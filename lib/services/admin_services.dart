@@ -33,26 +33,26 @@ class AdminService {
     return [
       Admin(
         id: startId,
-        name: 'Dika',
-        email: 'Dika.admin@company.com',
+        name: 'Ahmad Fauzi',
+        email: 'ahmad.admin@company.com',
         department: 'IT Infrastructure',
       ),
       Admin(
         id: startId + 1,
-        name: 'Siti',
+        name: 'Siti Rahmawati',
         email: 'siti.admin@company.com',
         department: 'Human Resources',
       ),
       Admin(
         id: startId + 2,
-        name: 'Bagus',
-        email: 'bagus.admin@company.com',
+        name: 'Budi Santoso',
+        email: 'budi.admin@company.com',
         department: 'Operations',
       ),
       Admin(
         id: startId + 3,
-        name: 'Dwi',
-        email: 'dwi.admin@company.com',
+        name: 'Dewi Lestari',
+        email: 'dewi.admin@company.com',
         department: 'Finance & Audit',
       ),
     ];

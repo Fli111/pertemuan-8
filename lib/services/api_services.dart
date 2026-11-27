@@ -9,8 +9,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../models/user_model.dart';
 
 class ApiService {
-  // TODO: Ganti 0 dengan 3 digit terakhir NIM Anda (contoh: 345)
-  static const int nimN = 162;
+  // NIM: 184
+  static const int nimN = 184;
 
   static int get baseUserId => 1000 + nimN;
 
@@ -290,6 +290,12 @@ class ApiService {
       'name': 'Chelsey Dietrich',
       'email': 'Lucio_Hettinger@annie.ca',
       'city': 'Roscoeview',
+    },
+    {
+      'id': 6,
+      'name': 'Mrs. Dennis Schulist',
+      'email': 'Karley_Dach@jasper.info',
+      'city': 'South Christy',
     },
   ];
 }
